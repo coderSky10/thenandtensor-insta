@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Came here from Instagram? Welcome. This is the code behind the videos.</b><br>
-  No camera and no editing app. Every drop, petal, spark and note of music is drawn by Python.
+  No camera and no editing app. Every drop, petal, wing and note of music is drawn by Python.
 </p>
 
 <p align="center">
@@ -73,9 +73,68 @@ A drop falls. The splash freezes into a crown, the crown catches fire and folds 
 
 ---
 
+## 🦋 Film 2: The Glowing Garden
+
+A golden butterfly flies through a night garden. The flowers it touches light up, white daisies bloom into an infinity sign, and then the whole garden rises and becomes a heart.
+
+<table>
+  <tr>
+    <td width="33%"><img src="glowing-garden/images/1-garden.webp" alt="The butterfly flying down into glowing flowers" width="100%"></td>
+    <td width="33%"><img src="glowing-garden/images/2-infinity.webp" alt="Daisies blooming into an infinity sign" width="100%"></td>
+    <td width="33%"><img src="glowing-garden/images/3-heart.webp" alt="The garden rising to form a heart" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center">It lands, they glow</td>
+    <td align="center">Daisies become ∞</td>
+    <td align="center">The garden becomes a heart</td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/coderSky10/thenandtensor-insta@main/glowing-garden/watch.mp4"><b>▶ Watch the film with music</b></a>
+  &nbsp;·&nbsp;
+  <a href="glowing-garden/glowing-garden-full-hd.mp4?raw=true"><b>⬇ Full HD film</b></a>
+  &nbsp;·&nbsp;
+  <a href="glowing-garden/glowing_garden.py"><b>📄 Get the code</b></a>
+</p>
+
+**Make your own in your browser:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/coderSky10/thenandtensor-insta/blob/main/glowing-garden/glowing_garden_colab.ipynb)
+
+<details>
+<summary><b>Change the words, or use your own photo</b></summary>
+<br>
+
+| Add this | What it does |
+|---|---|
+| `--line1 "Happy birthday,"` | Changes the first line of the message |
+| `--line2 "Mum."` | Changes the second line |
+| `--photo me.png` | Turns your photo into a portrait made of flowers, in place of the heart |
+| `--no-crown` | Leaves out the flower crown on a portrait |
+| `--out film.mp4` | Names your video |
+
+**About the photo:** use a head-and-shoulders picture with the background already removed, saved as a PNG. Most phones can do that. Please only use photos of people who are happy to be in it.
+
+</details>
+
+<details>
+<summary><b>How does it work?</b></summary>
+<br>
+
+- **Petals** are curved 3D sheets. Look very closely and their texture is "I love you", written tiny in many languages.
+- **The garden** is about 15,000 flowers placed in a 3D world, with gusts of wind moving through them.
+- **The camera** follows one smooth path and ends exactly where it began, so the film loops without a cut.
+- **The heart or portrait** is thousands of tiny flowers, each one flying up from a spot in the garden.
+- **The music** is piano, strings and bells, built from sine waves.
+
+It's all in one file: [`glowing_garden.py`](glowing-garden/glowing_garden.py).
+
+</details>
+
+---
+
 ## How to run it
 
-**In your browser (easiest):** press the "Open in Colab" button under the film. You need a free Google account. Then press ▶ on each box, from top to bottom.
+**In your browser (easiest):** press the "Open in Colab" button under a film. You need a free Google account. Then press ▶ on each box, from top to bottom.
 
 **On your own computer:**
 
@@ -92,7 +151,15 @@ python one_drop.py --width 540              # a small, faster film
 python one_drop.py                          # Full HD with music
 ```
 
-On a small two-core computer, Full HD took about 6 minutes.
+For the other film, go into the `glowing-garden` folder instead and run:
+
+```bash
+python glowing_garden.py --still 28         # one picture, to check it works
+python glowing_garden.py --scale 0.5        # a small, faster film
+python glowing_garden.py                    # Full HD with music
+```
+
+On a small two-core computer, Full HD took about 6 minutes for One Drop and 30 minutes for The Glowing Garden.
 
 ---
 
