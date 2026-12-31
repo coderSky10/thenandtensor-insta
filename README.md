@@ -73,64 +73,9 @@ A drop falls. The splash freezes into a crown, the crown catches fire and folds 
 
 ---
 
-## 🌸 Film 2: Wisteria Tunnel
-
-Six lines of code type themselves on screen, and a world grows out of them. Then you glide down a river, under hanging wisteria, from morning into moonlight.
-
-<table>
-  <tr>
-    <td width="33%"><img src="wisteria-tunnel/images/1-code.webp" alt="Six lines of code typing while a world appears" width="100%"></td>
-    <td width="33%"><img src="wisteria-tunnel/images/2-tunnel.webp" alt="Gliding through hanging wisteria" width="100%"></td>
-    <td width="33%"><img src="wisteria-tunnel/images/3-moonlight.webp" alt="The tunnel opens onto a moonlit lake" width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center">Six lines, one world</td>
-    <td align="center">Through the tunnel</td>
-    <td align="center">Into the moonlight</td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/coderSky10/thenandtensor-insta@main/wisteria-tunnel/watch.mp4"><b>▶ Watch the film with music</b></a>
-  &nbsp;·&nbsp;
-  <a href="wisteria-tunnel/wisteria-tunnel-full-hd.mp4?raw=true"><b>⬇ Full HD film</b></a>
-  &nbsp;·&nbsp;
-  <a href="wisteria-tunnel/wisteria_tunnel.py"><b>📄 Get the code</b></a>
-</p>
-
-**Make your own in your browser:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/coderSky10/thenandtensor-insta/blob/main/wisteria-tunnel/wisteria_tunnel_colab.ipynb)
-
-<details>
-<summary><b>Change the words and flowers</b></summary>
-<br>
-
-| Add this | What it does |
-|---|---|
-| `--line1 "Happy birthday,"` | Changes the first big line at the end |
-| `--line2 "Mum."` | Changes the second big line |
-| `--line3 "..."` and `--line4 "..."` | Change the two small lines |
-| `--clean` | Leaves out all the writing |
-| `--seed 7` | Gives a different arrangement of flowers |
-| `--width 2160` | Makes the film in 4K |
-
-</details>
-
-<details>
-<summary><b>How does it work?</b></summary>
-<br>
-
-- **Every cluster of wisteria** is hundreds of small two-tone blossoms around a green stem. Each kind is painted once, then hung in the tunnel at many sizes.
-- **The river** is a mirror. An upside-down copy of the world is folded by six moving waves.
-- **The light** changes all the time: soft morning, pink dusk, then a full moon with fireflies.
-- **The music** is piano, strings and bells, built from sine waves. A tiny bell rings for every line of code.
-
-</details>
-
----
-
 ## How to run it
 
-**In your browser (easiest):** press the "Open in Colab" button under a film. You need a free Google account. Then press ▶ on each box, from top to bottom.
+**In your browser (easiest):** press the "Open in Colab" button under the film. You need a free Google account. Then press ▶ on each box, from top to bottom.
 
 **On your own computer:**
 
@@ -147,9 +92,7 @@ python one_drop.py --width 540              # a small, faster film
 python one_drop.py                          # Full HD with music
 ```
 
-For the other film, go into its folder and use `wisteria_tunnel.py` in the same way.
-
-On a small two-core computer, Full HD took about 6 minutes for One Drop and 11 minutes for Wisteria Tunnel.
+On a small two-core computer, Full HD took about 6 minutes.
 
 ---
 
